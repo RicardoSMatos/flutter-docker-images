@@ -2,12 +2,16 @@
   "$comment": "Flutter versions to build. `aliases` are extra tags pointing at that version; keep `stable`/`latest` on exactly one entry.",
   "versions": [
     {
-      "version": "3.50.0",
+      "version": "3.50.1",
       "aliases": [
         "3.50",
         "stable",
         "latest"
       ]
+    },
+    {
+      "version": "3.50.0",
+      "aliases": []
     },
     {
       "version": "3.47.9",
